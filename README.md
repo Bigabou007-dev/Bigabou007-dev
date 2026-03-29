@@ -46,6 +46,7 @@
 ### 🤝 Let's Connect
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aboubakar-camara-978981281/"><img src="https://img.shields.io/badge/LinkedIn-Aboubakar_Camara-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="http://www.lagoontechsystems.com"><img src="https://img.shields.io/badge/Website-lagoontechsystems.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="mailto:contact@lagoontechsystems.com"><img src="https://img.shields.io/badge/Email-contact@lagoontechsystems.com-red?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
